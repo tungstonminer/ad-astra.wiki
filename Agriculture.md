@@ -15,14 +15,14 @@ even breed them to make a zoo.
 
 
 
-### Growing Fruit
+### Growing Fruit & Nuts
 
 HarvestCraft adds a large variety of fruit and other useful trees.  Like the
 other trees in Ad Astra, these are "dynamic" trees which grow in gradual stages
 from seed to full-size.  Unlike standard trees, these will randomly form buds
-under leaf blocks from time-to-time.  These may be harvested by right-clicking.
-The fruit will drop off the tree if it's ripe, and another bud will eventually
-form somewhere else.
+under leaf blocks from time-to-time.  These may be harvested by right-clicking
+once they are mature.  The fruit will drop off the tree if it's ripe, and
+another bud will eventually form somewhere else.
 
 
 
@@ -30,8 +30,8 @@ form somewhere else.
 
 Ad Astra uses Pam's HarvestCraft to supplement the usual food crops provided by
 vanilla Minecraft.  You'll find small, wild gardens scattered around the world
-which contain isolated vegetables.  Don't eat them!  Instead, convert the
-vegetables to seeds and cultivate them in your own farm.
+which contain seeds for many different plants.  Bring these seeds back home and
+cultivate them in your own farm.
 
 
 

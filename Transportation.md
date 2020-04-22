@@ -28,7 +28,8 @@ options you have for each.
 
 ### Sea
 
-  * By swimming.  Nothing new here, but you won't get around in a hurry.
+  * By swimming.  Make yourself a SCUBA suit from Better Diving to both move
+    faster in the water, and to be able to hold your breath far longer.
   * By raft.  It's slow, but it's better than swimming and cheap to make.
   * By powered boat.  MrCrayfish's Vehicles Mod as a few different selections
     for getting about on the water as well, but, again, you'll need fuel to

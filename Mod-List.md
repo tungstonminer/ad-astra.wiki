@@ -317,7 +317,7 @@ With pretty close to 140 mods, Ad Astra is a pretty complex modpack, with a lot
 of incompatibilities and strange overlaps between its various mods.
 CraftTweaker and its various plugins have been invaluable in sorting out the
 chaos behind the scenes.  You'll never know they're there, but when you find
-that you can make a bucket from tin ingots or that fuel for you McCrayfish
+that you can make a bucket from tin ingots or that fuel for your McCrayfish
 vehicle can be made with a Thermal Expansion refinery, it's CraftTweaker you
 have to thank.
 

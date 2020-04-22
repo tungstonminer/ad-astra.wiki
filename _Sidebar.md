@@ -4,7 +4,7 @@
 
 * [Food](Agriculture)
 * [Geography](Geography)
-* [Mining](Mining)
+* [Navigation](Navigation)
 * [Transportation](Transportation)
 * [UI Tweaks](UI-Tweaks)
 
