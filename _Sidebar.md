@@ -6,6 +6,7 @@
 * [Geography](Geography)
 * [Navigation](Navigation)
 * [Transportation](Transportation)
+* [Trading](Trading)
 * [UI Tweaks](UI-Tweaks)
 
 ### About
