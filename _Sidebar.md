@@ -8,6 +8,7 @@
 * [Transportation](Transportation)
 * [Trading](Trading)
 * [UI Tweaks](UI-Tweaks)
+* [Starting Out](Starting-Out)
 
 ### About
 
