@@ -180,7 +180,7 @@ dangerous, the man-eating plant, the Foliaath, hides among the dense foliage.
 *Minerals*
 
   * Limestone (common) — forms vast, flat deposits just under the soil
-  * Tin (common) — sparse near the surface, denser deep underground
+  * Aluminum (common) — sparse near the surface, denser deep underground
   * Zinc (uncommon) — sparse near the surface, denser deep underground
 
 
@@ -534,7 +534,7 @@ have to content with Blitzes, who are cousins of the more well-known Blaze.
 *Minerals*
 
   * Diorite (common) — large blocks form deep underground
-  * Aluminum (common) — sparse near the surface, denser deep underground
+  * Tin (common) — sparse near the surface, denser deep underground
   * Zinc (uncommon) — sparse near the surface, denser deep underground
 
 
