@@ -320,6 +320,7 @@ surface!
   * Kangaroo (uncommon, night)
   * Komodo Dragon (rare, day)
   * Gila Monster (rare, night)
+  * Blaze (rare, underground)
 
 *Vegetables*
 
@@ -354,6 +355,7 @@ Golems which defend villagers come from...
   * Llama (common, day)
   * Andean Condor (rare, day)
   * Wolf (rare, night)
+  * Basalz (rare, underground)
   * Naga (rare, day)
 
 *Vegetables*
@@ -524,6 +526,7 @@ have to content with Blitzes, who are cousins of the more well-known Blaze.
   * Rabbit (common, dawn & dusk)
   * Bison (common, day)
   * Horse (uncommon, day)
+  * Blitz (rare, underground)
 
 *Vegetables*
 

@@ -255,6 +255,8 @@ pick a healthy selection for you.
 
 * [Corpse](https://www.curseforge.com/minecraft/mc-mods/corpse)
     — leave a corpse behind when you die with all your stuff on it
+* [Dirt 2 Path](https://www.curseforge.com/minecraft/mc-mods/dirt2path)
+    — convert dirt into a grass path directly without waiting
 * [Fence Jumper](https://www.curseforge.com/minecraft/mc-mods/fence-jumper)
     — hop over fences
 * [Morpheus](https://www.curseforge.com/minecraft/mc-mods/morpheus)
@@ -269,15 +271,16 @@ pick a healthy selection for you.
 Let's face it... Minecraft's user interface can be pretty clunky.  Keyboard
 Wizard is an absolute must to manage your key bindins with this many mods.
 Inventory Tweaks and Mouse Tweaks make moving items around a bit easier, while
-No Recipe Book and Toast Control remove some further annoyances.  OptiFine will
-help you computer with the drawing (and even provides shader support if you have
-a super fancy rig).  Finally, Just Enough Items and its family of plug-ins will
-help you remember all the hundreds of recipes all the advanced tech provides.
+No Recipe Book and Toast Control remove some further annoyances. Finally, Just
+Enough Items and its family of plug-ins will help you remember all the hundreds
+of recipes all the advanced tech provides.
 
 * [Better Placement](https://www.curseforge.com/minecraft/mc-mods/better-placement)
     — avoid accidental placement of blocks
 * [Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options)
     — you'll start with some sensible default keybindings
+* [Dynamic Lights](https://www.curseforge.com/minecraft/mc-mods/dynamic-lights)
+    — glowing or lighted blocks cast light when held in the hand
 * [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks)
     — you can sort your inventory
 * [Just Enough BrewCraft](https://www.curseforge.com/minecraft/mc-mods/just-enough-brewcraft)
@@ -300,8 +303,6 @@ help you remember all the hundreds of recipes all the advanced tech provides.
     — move items around in your inventory more efficiently
 * [No Recipe Book](https://www.curseforge.com/minecraft/mc-mods/no-recipe-book/)
     — hide the silly Recipe Book button in your inventory
-* [OptiFine](https://www.optifine.net)
-    — optimize graphic performance of Minecraft
 * [ReAuth](https://www.curseforge.com/minecraft/mc-mods/reauth)
     — log in again from inside the game, if necessary
 * [SmoothFont](https://www.curseforge.com/minecraft/mc-mods/smooth-font)
@@ -323,6 +324,8 @@ have to thank.
 
 * [Advanced Rocketry Tweaker](https://www.curseforge.com/minecraft/mc-mods/advanced-rocketry-tweaker)
     — allow CraftTweaker to adjust recipes from AR machines
+* [Content Tweaker](https://www.curseforge.com/minecraft/mc-mods/contenttweaker)
+    — add custom blocks to the game
 * [Craft Tweaker 2](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)
     — write scripts to alter items, recipes, and much more
 * [Just Enough Items: Integration](https://www.curseforge.com/minecraft/mc-mods/jei-integration)

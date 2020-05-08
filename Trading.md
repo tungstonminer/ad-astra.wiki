@@ -8,13 +8,29 @@ Foundation's coins.
 
 ### Acessing the Trade System
 
-By default, the `tab` key will bring up the Oxygen menu.  You'll want to explore
+By default, the `F4` key will bring up the Oxygen menu.  You'll want to explore
 the various options in detail, but the part which relates to trades is "Market".
-In here, you can see a list of what other players have put up for sale, and add
-your own items.  Placing a deal has a small fee, but each player starts out with
-a small amount of money to get started.  Deals are accessible to all players on
-the server, regardless of their location, and remain available for over a week
-once placed.
+
+![oxygen menu](images/oxygen-menu.png)
+
+Once you've selected "Market", press "e" to display the items available for
+purchase.
+
+![market](images/market.png)
+
+In here, you can see a list of what other players have put up for sale.
+Double-clicking on an item will purchase it, if you have enough money (your
+account balance is displayed in the lower right).  If you want to list your own
+items for sale, open the menu in the top-right, and select "Selling".
+
+![selling](images/selling.png)
+
+Here, you can double-click on any item to sell it.  Choose the quantity you wish
+to sell, and either a unit price or a total price for the lot.  Press "e" to
+confirm the offer.  More expensive items will incur fees in the marketplace
+itself, but selling less expensive items is free.  Offers remain on the market
+for 10 days, and, if they remain unsold after that time, are returned to the
+seller.
 
 
 

@@ -73,3 +73,21 @@ Leather is another item which is a bit harder to come by from its usual sources
 as domesticated cows are only to be found in villages.  However, if you craft
 yourself a Knife, you can use it to tan the Fur you get from many of the wild
 animals back to just Leather.
+
+
+
+### Dusts, Powders, and Dyes
+
+Early on, you won't have access to a Pulverizer to make dusts and powders, and
+yet, you'll almost certainly want to make bronze tools, pulverized charcoal (for
+black dye), and various other metals dusts for alloys.  Fortunately, you can
+easily do so using a hammer and anvil.  Just arrange them in a crafting grid
+with a block of the material to be crushed in between, and you'll get pulverized
+material back again.
+
+![anvil usage](images/anvil-to-dust.png)
+
+Many of the common materials used as dyes can be obtained either in this fashion
+(e.g., coal and charcoal dust can be used to make black pigment), or by crushing
+various berries in a morter & pestle.  Pigments can then be blended in the usual
+manner.
