@@ -28,4 +28,4 @@ soon as your issue gets resolved.
 ### Discord
 
 We generally keep in touch using a Discord channel.  Feel free to [join
-us](https://discord.gg/gsxZVTu)!
+us](https://discord.gg/NHfuk6N)!
