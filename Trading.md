@@ -4,6 +4,7 @@ up in person.  So, the modpack includes the Oxygen trade system, as well as
 Fex's Small Money for its automated teller machine (ATM), and Thermal
 Foundation's coins.
 
+[![Mod Spotlight: Oxygen Market](images/video-mod-spotlight-oxygen-market.png)](https://youtu.be/5OJCZjsQoIo)
 
 
 ### Acessing the Trade System
