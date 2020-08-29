@@ -176,8 +176,7 @@ else will do, make your own decorative blocks with Chisels & Bits.
     — create complex new blocks using 1/16th scale "bits"
 * [Extra Bit Manipulation](https://www.curseforge.com/minecraft/mc-mods/extra-bit-manipulation)
     — take your Chisels & Bits creations to the next level
-* [Flat Colored Blocks](https://www.curseforge.com/minecraft/mc-mods/flat-colored-blocks)
-    - create blocks in any solid color for Chisels & Bits
+* [Flat Colored Blocks](https://www.curseforge.com/minecraft/mc-mods/flat-colored-blocks) - create blocks in any solid color for Chisels & Bits
 * [Macaw's Bridges](https://www.curseforge.com/minecraft/mc-mods/macaws-bridges)
     — a variety of decorative bridges
 * [Macaw's Roofs](https://www.curseforge.com/minecraft/mc-mods/macaws-roofs)
