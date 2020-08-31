@@ -95,6 +95,8 @@ your disposal, you can hook up force fields, teleporters, and other high-tech
 devices with RF Tools, or even set up matter-energy storage system with Refined
 Storage.
 
+* [Drawbridges](https://www.curseforge.com/minecraft/mc-mods/drawbridges)
+    — extend and retract drawbridges from a single block
 * [Extreme Reactors](https://www.curseforge.com/minecraft/mc-mods/extreme-reactors)
     — create huge multi-block nuclear reactors
 * [Gauges and Switches](https://www.curseforge.com/minecraft/mc-mods/redstone-gauges-and-switches)
