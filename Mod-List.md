@@ -249,7 +249,7 @@ others to buy your excess stuff.
 
 There's nothing worse than being a long way from home, and having an...
 accident.  You stuff gets scattered all over, and there's no hope of getting
-back to the scene before it vanishes.  The Corpse mod leaves your body behind
+back to the scene before it vanishes.  The GraveStone mod leaves a grave behind
 with all its items intact for you (or a friend... or enemy) to recover later.
 Morpheus, the god of slumber, will make sure everyone sleeps when anyone does.
 Finally, it will no longer do to survive on an unrelenting diet of baked
@@ -257,8 +257,8 @@ potatoes and apples; Spice of Life will ensure that you have a rotation of at
 least 6 items in your diet and provides the handy lunch box to automatically
 pick a healthy selection for you.
 
-* [Corpse](https://www.curseforge.com/minecraft/mc-mods/corpse)
-    — leave a corpse behind when you die with all your stuff on it
+* [Gravestone](https://www.curseforge.com/minecraft/mc-mods/gravestone)
+    — leave a grave behind when you die with all your stuff on it
 * [Dirt 2 Path](https://www.curseforge.com/minecraft/mc-mods/dirt2path)
     — convert dirt into a grass path directly without waiting
 * [Fence Jumper](https://www.curseforge.com/minecraft/mc-mods/fence-jumper)
