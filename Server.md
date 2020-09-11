@@ -23,8 +23,9 @@ sure you can play the modpack in a single-player world.  You'll find that the
 modpack is already configured with the official server, so you can log in as
 soon as your issue gets resolved.
 
-Once you've had a chance to check out the server, please consider donating to
-help cover the montly hosting costs at [Patreon](https://www.patreon.com/tungstonminer).
+Once you've had a chance to check out the server, please consider donating at
+[Patreon](https://www.patreon.com/tungstonminer) to help cover the hosting
+costs.
 
 
 
