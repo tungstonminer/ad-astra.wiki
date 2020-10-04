@@ -351,7 +351,6 @@ Of course, behind the scenes, there's a ton of free, open-source code which driv
 * [CoFH Core](https://www.curseforge.com/minecraft/mc-mods/cofh-core)
 * [CodeChickenLib](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8)
 * [CreativeCore](https://www.curseforge.com/minecraft/mc-mods/creativecore)
-* [Fex's Common Library](https://www.curseforge.com/minecraft/mc-mods/fexcraft-common-library)
 * [FoamFlower](https://www.curseforge.com/minecraft/mc-mods/foamflower)
 * [Forge Multipart](https://www.curseforge.com/minecraft/mc-mods/forge-multipart-cbe)
 * [Forgelin](https://www.curseforge.com/minecraft/mc-mods/shadowfacts-forgelin)
