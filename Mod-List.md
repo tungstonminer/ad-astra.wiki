@@ -206,6 +206,8 @@ on a diet of only baked potatoes!  To help you set up a working kitchen, use the
 tools from Cooking for Blockheads to track your recipies and help with the
 cooking.
 
+* [Bonsai Trees 2](https://www.curseforge.com/minecraft/mc-mods/bonsai-trees)
+    — grow tiny versions of the various trees in the modpack
 * [Cooking for Blockheads](https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads)
     — a multi-block kitchen which makes cooking foods much easier
 * [Pam's BrewCraft](https://www.curseforge.com/minecraft/mc-mods/pams-brewcraft)
@@ -232,16 +234,14 @@ others to buy your excess stuff.
     — half-sized versions of compacting drawers from Storage Drawers
 * [Crafting Station](https://www.curseforge.com/minecraft/mc-mods/crafting-station)
     — just the Crafting Station from Tinker's Construct
-* [Fex's Small Money Mod](https://www.curseforge.com/minecraft/mc-mods/fsmm)
-    — an ATM machine so you can deposit and withdraw coins
-* [Oxygen](https://www.curseforge.com/minecraft/mc-mods/oxygen-core)
-    — a full in-game trading system (see [Trading](Trading.md))
 * [Refined Storage Addons](https://www.curseforge.com/minecraft/mc-mods/refined-storage-addons)
     — adds the wireless crafting grid to Refined Storage
 * [Refined Storage](https://www.curseforge.com/minecraft/mc-mods/refined-storage)
     — store your items as energy in a matter-energy conversion system
 * [Storage Drawers](https://www.curseforge.com/minecraft/mc-mods/storage-drawers)
     — keep items easily at hand in little cubbies instead of chests
+* [Vending Block](https://www.curseforge.com/minecraft/mc-mods/vending-block)
+    — set up a single-block vending machine to sell things
 
 
 
@@ -283,8 +283,6 @@ of recipes all the advanced tech provides.
     — avoid accidental placement of blocks
 * [Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options)
     — you'll start with some sensible default keybindings
-* [Dynamic Lights](https://www.curseforge.com/minecraft/mc-mods/dynamic-lights)
-    — glowing or lighted blocks cast light when held in the hand
 * [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks)
     — you can sort your inventory
 * [Just Enough BrewCraft](https://www.curseforge.com/minecraft/mc-mods/just-enough-brewcraft)
