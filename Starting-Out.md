@@ -81,11 +81,9 @@ animals back to just Leather.
 Early on, you won't have access to a Pulverizer to make dusts and powders, and
 yet, you'll almost certainly want to make bronze tools, pulverized charcoal (for
 black dye), and various other metals dusts for alloys.  Fortunately, you can
-easily do so using a hammer and anvil.  Just arrange them in a crafting grid
-with a block of the material to be crushed in between, and you'll get pulverized
+easily do so using a hammer and a chunk of stone.  Just arrange them in a crafting grid
+with a full block of the material to be crushed in between, and you'll get pulverized
 material back again.
-
-![anvil usage](images/anvil-to-dust.png)
 
 Many of the common materials used as dyes can be obtained either in this fashion
 (e.g., coal and charcoal dust can be used to make black pigment), or by crushing
