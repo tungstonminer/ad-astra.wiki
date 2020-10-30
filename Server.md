@@ -33,3 +33,17 @@ costs.
 
 We generally keep in touch using a Discord channel.  Feel free to [join
 us](https://discord.gg/NHfuk6N)!
+
+
+
+### Ad Astra 2 Etiquette
+
+As we've been playing on our current world for a while now, certain "customs" have developed among the players on the server.  Please make sure you're familiar with these customers before actively joining the server.
+
+* the spawn village, Apollo, has a strict grid system (16mx21m with roads which are 3m wide with a 1m verge on each side
+* city blocks which contain a sign are the property of the player whose name is listed
+* city blocks without any sign are free for players to use
+* there are certain "community" blocks which are intended to always remain available for all players (e.g., the town square, the bazaar, the industrial building, the airship landing pad, etc.)
+* players may remain in town or relocate elsewhere as they choose
+* players may place vending blocks to sell whatever they like in the bazaar
+* all new players can apply to TungstonMiner for two stacks of silver coins to start out, and are quite welcome both to mint their own coins, and to exchange them using the vending blocks in the bazaar
